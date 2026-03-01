@@ -6,8 +6,8 @@ function readSecret($secretName) {
 
 $host = 'db-server';
 $user = 'app_user';
-$pass = readSecret('db_user_pass');
-$db   = 'my_app_db';
+$pass = 'root';
+$db   = 'assignment07';
 
 $conn = new mysqli($host, $user, $pass, $db);
 
